@@ -14,6 +14,8 @@ Passing combinations (1 - 2, triangle)
 
 Intention within context
 
+Attacking setup
+
 Player moves in empty space
 
 Off the ball player movement
