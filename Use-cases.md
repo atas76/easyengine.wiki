@@ -16,6 +16,8 @@ Pass within attacking space
 
 - combination
 
+- threat variance
+
 - pitch control variance
 
 Move within attacking space
