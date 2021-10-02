@@ -1,6 +1,12 @@
 Probability model enhancement: DONE
 
-Pass within attacking space (forward attacking line, pivot)
+Pass within attacking space 
+
+- pivot
+
+- unmarked player
+
+- forward attacking line
 
 Move within attacking space
 
