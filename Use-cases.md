@@ -1,24 +1,6 @@
 Probability model enhancement: DONE
 
-Pass within attacking space 
 
-- pivot
-
-- unmarked player
-
-- backpass
-
-- unmarked secure player
-
-- forward attacking line
-
-- cross
-
-- combination
-
-- threat variance
-
-- pitch control variance
 
 Move within attacking space
 
@@ -41,6 +23,26 @@ Attacking setup
 Player moves in empty space
 
 Off the ball player movement
+
+Pass within attacking space 
+
+- pivot
+
+- unmarked player
+
+- backpass
+
+- unmarked secure player
+
+- forward attacking line
+
+- cross
+
+- combination
+
+- threat variance
+
+- pitch control variance
 
 Back pass to goalkeeper from midfield
 
