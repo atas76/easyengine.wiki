@@ -10,6 +10,8 @@ Pass within attacking space
 
 - forward attacking line
 
+- pitch control variance
+
 Move within attacking space
 
 Move within attacking wing
