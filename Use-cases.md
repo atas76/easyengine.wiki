@@ -12,6 +12,8 @@ Pass within attacking space
 
 - forward attacking line
 
+- cross
+
 - pitch control variance
 
 Move within attacking space
