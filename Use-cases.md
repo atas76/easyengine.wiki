@@ -8,6 +8,8 @@ Move within attacking wing
 
 Shot rebound possession
 
+Cross receiving possession
+
 Back pass from attack
 
 Pass within short space
