@@ -1,6 +1,6 @@
 Probability model enhancement: DONE
 
-Pass within attacking space
+Pass within attacking space (forward attacking line, pivot)
 
 Move within attacking space
 
