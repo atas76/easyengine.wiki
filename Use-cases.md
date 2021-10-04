@@ -1,8 +1,10 @@
 Probability model enhancement: DONE
 
-
-
 Move within attacking space
+
+- penalty area
+
+- dribble
 
 Move within attacking wing
 
